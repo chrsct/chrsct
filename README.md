@@ -1,6 +1,6 @@
 # Hello, I am Christian Miel B. Talurong!
 
-I am a passionate **Web Developer** and **Aspiring Game Developer** who loves building things from the ground up. I believe in writing clean, efficient code and truly understanding how everything works under the hood—which is why I write my code from scratch without relying on AI generation. 
+I am a passionate **Web Developer** and **Aspiring Game Developer** who loves building things from the ground up. I believe in writing clean, efficient code and truly understanding how everything works under the hood which is why I write my code from scratch without relying on AI generation. 
 
 I just graduated Grade 12 (April 23, 2026!) and am fully focused on leveling up my software engineering and game logic skills.
 
@@ -45,8 +45,8 @@ I build and break things on a minimal, bleeding-edge Linux environment.
 | Component | Specification |
 | :--- | :--- |
 | **Laptop** | HP Laptop 15-Fc1058AU |
-| **OS / Kernel** | Arch Linux x86_64 (`Linux 7.2.11-zen1-1-zen`) |
-| **WM** | Hyprland 0.56.2 (Wayland) |
+| **OS / Kernel** | Arch Linux x86_64 (`Linux 7.2.11-zen1-1-zen` & `Linux 6.18.66-1-lts`) |
+| **WM** | Hyprland 0.57.2 (Wayland) |
 | **CPU** | AMD Ryzen 5 7535HS (12) @ 4.55 GHz |
 | **GPU** | AMD Radeon 660M [Integrated] |
 | **Memory** | 2x8GB(16GB) DDR5 5600MHz |
